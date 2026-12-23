@@ -1,0 +1,105 @@
+
+7. Printing statistics.
+
+=== column_peripheral ===
+
+   Number of wires:                100
+   Number of wire bits:            105
+   Number of public wires:          17
+   Number of public wire bits:      22
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 88
+     $_ANDNOT_                      29
+     $_AND_                          6
+     $_DFFE_PN0P_                    2
+     $_MUX_                          5
+     $_NAND_                         7
+     $_NOR_                          8
+     $_NOT_                          2
+     $_ORNOT_                        9
+     $_OR_                          17
+     $_XNOR_                         2
+     $_XOR_                          1
+
+=== flex_imc_top ===
+
+   Number of wires:               8312
+   Number of wire bits:           9535
+   Number of public wires:          34
+   Number of public wire bits:    1133
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               9046
+     $_ANDNOT_                    3824
+     $_AND_                        125
+     $_DFFE_PN0P_                  128
+     $_MUX_                        587
+     $_NAND_                        92
+     $_NOR_                         92
+     $_NOT_                        132
+     $_ORNOT_                      308
+     $_OR_                        3595
+     $_XNOR_                         5
+     $_XOR_                         92
+     bitcell_array                   1
+     column_peripheral              64
+     sequencer                       1
+
+=== sequencer ===
+
+   Number of wires:                749
+   Number of wire bits:            952
+   Number of public wires:          34
+   Number of public wire bits:     228
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                828
+     $_ANDNOT_                     237
+     $_AND_                         24
+     $_DFFE_PN0N_                    1
+     $_DFFE_PN0P_                   54
+     $_DFF_PN0_                      9
+     $_DFF_PN1_                      1
+     $_MUX_                         68
+     $_NAND_                        39
+     $_NOR_                         35
+     $_NOT_                         62
+     $_ORNOT_                       30
+     $_OR_                         150
+     $_XNOR_                        40
+     $_XOR_                         78
+
+=== design hierarchy ===
+
+   flex_imc_top                      1
+     column_peripheral              64
+     sequencer                       1
+
+   Number of wires:              15461
+   Number of wire bits:          17207
+   Number of public wires:        1156
+   Number of public wire bits:    2769
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              15441
+     $_ANDNOT_                    5917
+     $_AND_                        533
+     $_DFFE_PN0N_                    1
+     $_DFFE_PN0P_                  310
+     $_DFF_PN0_                      9
+     $_DFF_PN1_                      1
+     $_MUX_                        975
+     $_NAND_                       579
+     $_NOR_                        639
+     $_NOT_                        322
+     $_ORNOT_                      914
+     $_OR_                        4833
+     $_XNOR_                       173
+     $_XOR_                        234
+     bitcell_array                   1
+

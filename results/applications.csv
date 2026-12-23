@@ -1,0 +1,6 @@
+application,instructions,cycles,boolean_cycles,arithmetic_cycles,mode_switches,cycles_per_item,imc_pj_per_item,load_store_every_step_pj,load_store_io_only_pj,break_even_transfer_pj_per_bit
+hamming_search,33,126,63,63,63,1.97,12.65,16.83,1.79,0.329
+filtered_sum,7,107,43,64,15,1.67,10.74,3.75,1.90,0.253
+alpha_blend,3,195,39,156,29,3.05,19.58,5.21,1.74,0.557
+chacha_quarter_round,12,256,128,128,7,4.00,25.70,41.70,13.90,0.046
+saturating_relu,5,26,26,0,0,0.41,2.61,1.95,1.09,0.076

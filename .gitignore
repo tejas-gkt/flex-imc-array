@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.vcd
+*.vvp
+build/
+spice/models/
+.venv/

@@ -1,0 +1,7 @@
+# Generic-cell synthesis of the digital part. The bitcell array is a custom
+# macro, so it is kept as a black box and not counted.
+read_verilog -sv -Irtl rtl/column_peripheral.sv rtl/sequencer.sv rtl/flex_imc_top.sv
+read_verilog -sv -lib -Irtl rtl/bitcell_array.sv
+synth -top flex_imc_top
+check -assert
+tee -q -o results/synth_stats.txt stat

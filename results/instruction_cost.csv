@@ -1,0 +1,9 @@
+operation,cycles,imc_pj_per_column,load_store_array_pj,ratio,break_even_transfer_pj_per_bit
+8-row OR,1,0.100,0.489,4.87,0.000
+8-bit XOR,8,0.803,1.303,1.62,0.000
+8-bit ADD,8,0.803,1.303,1.62,0.000
+8-bit SUB,8,0.803,1.303,1.62,0.000
+8-bit compare,8,0.803,0.869,1.08,0.000
+24-bit accumulate of 8-bit,24,2.409,3.041,1.26,0.000
+8 x 8 multiply,79,7.931,1.738,0.22,0.194
+8 x 8 MAC into 20 bits,140,14.055,3.041,0.22,0.197
